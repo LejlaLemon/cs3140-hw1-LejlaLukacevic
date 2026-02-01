@@ -98,3 +98,35 @@ function countVowels(str){
 console.log(capitalize(word));
 console.log(reverse(word));
 console.log(countVowels(word));
+//part 3 of homework 1
+console.log("part 3 of homework 1");
+//creates a const object
+const student={
+    //properties: name,age,and grades
+    name:"Lejla",
+    age:20,
+    grades:[85, 92, 78, 90, 88],
+    //function getAverage gets the average grades
+    getAverage:function(){
+        //declare and initialzed total by 0
+        let total=0;
+        //for loop
+        for(const grade of this.grades){
+            //if the for loop statement is correct then total will be added by grade
+            total+=grade;
+        }
+        //returns the average by getting the total and divding the grades array length (which is 5)
+        return total/this.grades.length;
+    },
+    //isHonorRoll checks if the student is in the honor roll
+    isHonorRoll:function(){
+        //returns the average and if it's greater than 85 then it would be true
+        //else it's false
+        return this.getAverage()>85;
+    }
+};
+//prints out the name,age,average grade,and if the student is in the honor roll
+console.log("Name:", student.name);
+console.log("Age:",student.age);
+console.log("Average:",student.getAverage());
+console.log("Are You In The Honors Roll:",student.isHonorRoll());
