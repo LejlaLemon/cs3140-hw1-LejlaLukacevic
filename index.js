@@ -56,3 +56,45 @@ console.log(sum(arr_of_numbers));
 console.log(average(arr_of_numbers));
 console.log(min(arr_of_numbers));
 console.log(max(arr_of_numbers));
+//part 2 of homework 1
+console.log("part 2 of homework 1");
+//declared and initialized word as hello
+let word="hello";
+//function cpaitalizes the first letter in the word
+function capitalize(str){
+    //if statement checks the length of the word
+    if(str.length==0){
+        return str;
+    }
+    //uppercases the string
+    return str[0].toUpperCase()+str.slice(1);
+}
+//function reverse reverse the word hello
+function reverse(str){
+    //if statement checks the length of the word
+    if(str.length==0){
+        return str;
+    }
+    //returns the word by spilting the string and reverses the word
+    return str.split('').reverse().join('');
+}
+//function countvowels counts the vowels in the word
+function countVowels(str){
+    //delares and intilaized count by 0
+    let count=0;
+    //makes vowls immutable 
+    const vowels="aeiouAEIOU";
+    //for loop
+    for(const char of str){
+        //if theirs a vowel in the word it will increment count by 1
+        if(vowels.includes(char)){
+            count++;
+        }
+    }
+    //returns count
+    return count;
+}
+//prints out the results of the capitalize, reverse, and countVowels
+console.log(capitalize(word));
+console.log(reverse(word));
+console.log(countVowels(word));
